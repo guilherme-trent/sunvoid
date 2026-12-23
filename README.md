@@ -1,5 +1,9 @@
 # SUNVOID
 
+**O site e o bot de uma comunidade com mais de 1.700 membros no Discord.**
+
+![Seleção de agentes com o Lighter selecionado](telas/01-selecao-de-agentes.webp)
+
 > **Vitrine do projeto.** O código é privado. A plataforma está no ar em **[sunvoid.com.br](https://sunvoid.com.br)**; aqui estão o problema, a solução, as telas e as decisões de arquitetura.
 
 *English summary: SUNVOID is the Brazilian community for Zenless Zone Zero, and this is its platform: agent builds, a tier list with an open scoring formula, team compositions, guides, news, redeem codes, deals, a biweekly tournament, player profiles built from the in-game showcase and Pix donations. Sign-in is Discord-only, and the site and the Discord server work as one (roles, announcements, news import, build reviews, support tickets). Next.js, Neon Postgres, Better Auth, Cloudflare R2, Vercel.*
@@ -24,8 +28,6 @@ Uma plataforma completa, com um painel para a equipe e o Discord como parte do p
 
 ### Seleção de agentes
 O retrato grande, a ficha do agente e a grade com busca e filtros por atributo, especialidade e rank. Dá para navegar pelas setas do teclado e entrar com Enter.
-
-![Seleção de agentes com o Lighter selecionado](telas/01-selecao-de-agentes.webp)
 
 ### Página do agente
 Retrato, fala e vozes oficiais (em inglês e japonês), trazidos do site oficial do jogo com um clique no painel.
@@ -59,6 +61,11 @@ O Pix sai do Mercado Pago, e o pagamento é confirmado sozinho. O cargo de apoia
   <img src="telas/08-celular-agente.webp" alt="Página do agente no celular" width="260">
 </p>
 
+## Resultados
+- **De 40 minutos ou mais para menos de um minuto:** o tempo que a equipe de oito pessoas leva para publicar um guia com o novo painel.
+- **Nove rotinas automáticas** ligam o site ao Discord: notícias, ofertas, resultados de torneios e acesso editorial dos mentores eleitos.
+- **Mais de 1.700 membros** na comunidade do Discord.
+
 ## Arquitetura
 
 ```mermaid
@@ -88,3 +95,11 @@ Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS 4 · Neon (Pos
 
 ## Meu papel
 Criei SUNVOID no lançamento do jogo. Idealizei, desenhei e desenvolvi a plataforma inteira, da identidade visual à integração com o Discord, e sou o administrador.
+
+---
+
+[Portfólio](https://guilhermetrent.com.br) · [LinkedIn](https://www.linkedin.com/in/guilhermetrent/) · [Outros projetos](https://github.com/guilherme-trent)
+
+<sub>© 2026 Guilherme Trent. Textos, telas e design não podem ser reutilizados sem autorização.</sub>
+
+<sub>Site de fã, sem afiliação com a HoYoverse. Artes e personagens de Zenless Zone Zero são da HoYoverse.</sub>

@@ -56,7 +56,7 @@ O Pix sai do Mercado Pago, e o pagamento é confirmado sozinho. O cargo de apoia
 </p>
 
 ## Resultados
-- **De 40 minutos ou mais para menos de um minuto:** o tempo que a equipe de oito pessoas leva para montar e publicar uma build, o guia de equipamentos de um personagem, com o novo painel.
+- **De 40 minutos ou mais para 2 a 3 minutos:** o tempo que a equipe de oito pessoas leva para produzir cada ficha de equipamentos recomendados, o conteúdo principal do site.
 - **Nove rotinas automáticas** ligam o site ao Discord: notícias, ofertas, resultados de torneios e acesso editorial dos mentores eleitos.
 - **Mais de 1.700 membros** na comunidade do Discord.
 

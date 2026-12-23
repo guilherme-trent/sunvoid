@@ -2,7 +2,7 @@
 
 **O site e o bot de uma comunidade com mais de 1.700 membros no Discord.**
 
-![Seleção de agentes com o Lighter selecionado](telas/01-selecao-de-agentes.webp)
+![Painel da equipe: o que os editores enviaram, esperando revisão, e o que já foi aprovado ou rejeitado](telas/01-painel-revisao.webp)
 
 > **Vitrine do projeto.** O código é privado. A plataforma está no ar em **[sunvoid.com.br](https://sunvoid.com.br)**; aqui estão o problema, a solução, as telas e as decisões de arquitetura.
 
@@ -14,35 +14,29 @@ SUNVOID nasceu como servidor no Discord, no lançamento do jogo, e ganhou um sit
 ## A solução
 Uma plataforma completa, com um painel para a equipe e o Discord como parte do produto:
 
-- **Agentes e builds:** a seleção estilo jogo de luta e a página de cada agente, com builds verificadas pela equipe (discos, motores-W e atributos), habilidades e a ordem de evolução.
-- **Tier list com o cálculo aberto:** cada agente ganha uma nota de 0 a 100 a partir de cinco critérios, e quem visita vê de onde veio cada ponto. A equipe ajusta no painel, vê a prévia ao vivo e só então publica.
-- **Times, guias e notícias:** composições com a build indicada para cada agente e substitutos para cada vaga, guias escritos num editor visual, os códigos de resgate ativos e as notícias oficiais reunidas num lugar só, junto com os vídeos dos criadores parceiros.
-- **Sunvoid Cup:** a competição da comunidade, a cada 14 dias. A inscrição é pelo site, a liga sai do custo das equipes, para cada um disputar com contas parecidas com a sua, e o ranking é ao vivo. Os títulos chegam sozinhos no Discord.
-- **O perfil do jogador:** pelo UID do jogo, a vitrine de agentes vira imagem pronta para compartilhar, ao lado das builds curtidas e da ficha de cada um na comunidade: chegada, selos, ajudas dadas e o histórico no Cup.
-- **Ajuda entre jogadores:** no Discord, um comando mostra a build de quem pede ajuda, direto da vitrine do jogo. Quem ajuda ganha pontos e concorre a Mentor do Clube.
+- **Painel com revisão:** quem edita envia a mudança, quem revisa vê como vai ficar, ajusta e aprova, ou devolve com o motivo. O que um editor envia só entra no site depois de aprovado.
+- **Pessoas e papéis:** comunidade, editor, revisor e administrador. Cada um vê e faz só o que o seu papel permite.
+- **Missões e histórico:** a equipe marca o que precisa de atenção, alguém assume e conclui. Toda alteração guarda quem fez e quando.
 - **Ofertas:** jogos grátis e promoções de verdade, também de hardware. Os grátis da Epic e as promoções grandes da Steam chegam sozinhos, e quem quiser recebe um resumo semanal por e-mail.
 - **Apoio com Pix:** quem apoia entra com o Discord, paga o Pix e recebe o cargo de apoiador na hora, com agradecimento automático.
+- **Sunvoid Cup:** a competição da comunidade, a cada 14 dias. A inscrição é pelo site, a liga sai do custo das equipes, para cada um disputar com contas parecidas com a sua, e o ranking é ao vivo. Os títulos chegam sozinhos no Discord.
+- **Builds e tier list:** as recomendações da equipe para cada personagem, e uma nota de 0 a 100 com o cálculo aberto. A equipe vê a prévia ao vivo e só então publica.
+- **Times, guias e notícias:** composições com substitutos para cada vaga, guias escritos num editor visual, códigos de resgate e as notícias oficiais, junto com os vídeos dos criadores parceiros.
+- **O perfil do jogador:** pelo UID do jogo, a vitrine de agentes vira imagem pronta para compartilhar, ao lado das builds curtidas e da ficha de cada um na comunidade: chegada, selos, ajudas dadas e o histórico no Cup.
+- **Ajuda entre jogadores:** no Discord, um comando mostra a build de quem pede ajuda, direto da vitrine do jogo. Quem ajuda ganha pontos e concorre a Mentor do Clube.
 
 ## Telas
-> O site no ar, no tema escuro. Também existe o tema claro, que é o padrão.
+> Telas reais do sistema. No painel, as pessoas e os registros são **fictícios**.
 
-### Seleção de agentes
-O retrato grande, a ficha do agente e a grade com busca e filtros por atributo, especialidade e rank. Dá para navegar pelas setas do teclado e entrar com Enter.
+### Pessoas e papéis
+O administrador define o papel de cada pessoa num toque.
 
-### Página do agente
-Retrato, fala e vozes oficiais (em inglês e japonês), trazidos do site oficial do jogo com um clique no painel.
+![Pessoas da equipe com os papéis de editor, revisor e administrador](telas/02-painel-pessoas-e-papeis.webp)
 
-![Página do agente Lighter](telas/02-pagina-do-agente.webp)
+### Início do painel
+Os números do conteúdo, as missões abertas e as últimas alterações da equipe.
 
-### Builds verificadas
-Discos com o conjunto recomendado em destaque, motores-W com o refinamento indicado, atributos principais e a prioridade dos subatributos.
-
-![Build verificada do Lighter](telas/03-builds.webp)
-
-### Notícias
-As notícias oficiais do jogo chegam do próprio servidor no Discord: o bot lê o canal e a notícia aparece no site.
-
-![Notícias do jogo reunidas no site](telas/04-noticias.webp)
+![Início do painel com indicadores, missões disponíveis e últimas alterações](telas/03-painel-inicio.webp)
 
 ### Ofertas
 Jogos grátis para resgatar e promoções escolhidas pela equipe, com prazo e preço.
@@ -56,9 +50,9 @@ O Pix sai do Mercado Pago, e o pagamento é confirmado sozinho. O cargo de apoia
 
 ### No celular
 <p>
-  <img src="telas/07-celular-selecao.webp" alt="Seleção de agentes no celular" width="260">
+  <img src="telas/07-celular-revisao.webp" alt="Revisão do painel no celular" width="260">
   &nbsp;
-  <img src="telas/08-celular-agente.webp" alt="Página do agente no celular" width="260">
+  <img src="telas/08-celular-inicio.webp" alt="Início do painel no celular" width="260">
 </p>
 
 ## Resultados
